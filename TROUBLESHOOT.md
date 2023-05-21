@@ -1,6 +1,5 @@
 
-## known issues
-### `undo` not work
+## `undo` not work
 > check: https://github.com/FooSoft/anki-connect/pull/384
 
 - open addon folder
@@ -18,7 +17,7 @@
 
 ![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/ee6bed10-edbd-4afd-9aca-6d97c3a962eb)
 
-### Anki Connect Failed
+## Anki Connect Failed
 
 ![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/a8bc6df2-c68a-47a5-807c-f3671915e5b8)
 
