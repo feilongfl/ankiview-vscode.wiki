@@ -7,7 +7,7 @@
 
 ![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/14452f9f-8f44-48e3-8c8e-f08403b6435f)
 
-- add `undo` function
+- add `undo` function to `2055492159/__init__.py`
 
 ``` python
     @util.api()
