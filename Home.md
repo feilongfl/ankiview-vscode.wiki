@@ -14,6 +14,6 @@ Welcome to the ankiview-vscode wiki!
 
 ### enjoy it
 
-## known issues
-### `undo` not work
-check: https://github.com/FooSoft/anki-connect/pull/384
+## TROUBLESHOOT
+
+https://github.com/feilongfl/ankiview-vscode/wiki/TROUBLESHOOT
