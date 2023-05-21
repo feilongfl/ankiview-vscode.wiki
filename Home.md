@@ -2,6 +2,8 @@ Welcome to the ankiview-vscode wiki!
 
 ## INTRODUCT
 
+- [SCREENSHOT](https://github.com/feilongfl/ankiview-vscode/wiki/SCREENSHOT)
+
 ## USAGE(todo)
 
 ### Install [Anki](https://apps.ankiweb.net/) and [AnkiConnect](https://ankiweb.net/shared/info/2055492159)
