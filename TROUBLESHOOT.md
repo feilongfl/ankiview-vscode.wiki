@@ -9,14 +9,14 @@
 
 - add `undo` function
 
-![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/ee6bed10-edbd-4afd-9aca-6d97c3a962eb)
-
 ``` python
     @util.api()
     def guiUndo(self):
         self.window().undo()
         return True
 ```
+
+![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/ee6bed10-edbd-4afd-9aca-6d97c3a962eb)
 
 ### Anki Connect Failed
 
