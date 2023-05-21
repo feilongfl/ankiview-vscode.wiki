@@ -1,7 +1,22 @@
 
 ## known issues
 ### `undo` not work
-check: https://github.com/FooSoft/anki-connect/pull/384
+> check: https://github.com/FooSoft/anki-connect/pull/384
+
+- open addon folder
+
+![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/14452f9f-8f44-48e3-8c8e-f08403b6435f)
+
+- add `undo` function
+
+![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/ee6bed10-edbd-4afd-9aca-6d97c3a962eb)
+
+``` python
+    @util.api()
+    def guiUndo(self):
+        self.window().undo()
+        return True
+```
 
 ### Anki Connect Failed
 
