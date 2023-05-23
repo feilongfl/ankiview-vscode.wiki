@@ -27,5 +27,88 @@
 
 ![image](https://github.com/feilongfl/ankiview-vscode/assets/10269596/ab1748dc-a6de-44b6-84a1-928fbd5d01bf)
 
+## Customize style for ankiview
+
+> TL;DR
+>
+> Use `ankiview` class
+
+Ankiview will add `ankiview` class to anki cards.
+
+For Example:
+Show different picture on different devices.
+
+### Card Tamplate
+
+```html
+{{FrontSide}}
+
+<hr id=answer>
+
+<tts service="android" voice="ja_JP">
+{{正面}}
+</tts>
+
+{{背面}}
+
+<div class=imagev>{{image-Vertical}}</div>
+<div class=imageh>{{image-Horizontal}}</div>
+```
+
+### CSS
+
+``` css
+.card {
+ font-family: arial;
+ font-size: 24px;
+ text-align: center;
+}
+
+tts {
+	display: none;
+}
+
+.imageh{
+  width:50%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.imagev{
+  width:80%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.win .imagev {
+	display: none;
+}
+.mac .imagev {
+	display: none;
+}
+.linux .imagev {
+	display: none;
+}
+.ankiview .imagev {
+	display: none;
+}
+.mobile .imagev {
+}
+
+.win .imageh {
+}
+.mac .imageh {
+}
+.linux .imageh {
+}
+.mobile .imageh {
+	display: none;
+}
+.ankiview .imageh {
+}
+```
+
 
 
